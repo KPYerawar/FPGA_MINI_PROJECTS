@@ -1,0 +1,235 @@
+
+*** Running vivado
+    with args -log soundsensor.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source soundsensor.tcl
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Tue Jan 20 15:03:44 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source soundsensor.tcl -notrace
+create_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:06 . Memory (MB): peak = 1561.473 ; gain = 79.055 ; free physical = 2105 ; free virtual = 6760
+Command: read_checkpoint -auto_incremental -incremental /home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.srcs/utils_1/imports/synth_1/soundsensor.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.srcs/utils_1/imports/synth_1/soundsensor.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top soundsensor -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 14491
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2200.855 ; gain = 483.328 ; free physical = 1234 ; free virtual = 5890
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'eos_out', assumed default net type 'wire' [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.srcs/sources_1/new/soundsensor.v:56]
+INFO: [Synth 8-6157] synthesizing module 'soundsensor' [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.srcs/sources_1/new/soundsensor.v:23]
+INFO: [Synth 8-6157] synthesizing module 'xadc_wiz_0' [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.runs/synth_1/.Xil/Vivado-14449-VLSIdevbox/realtime/xadc_wiz_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'xadc_wiz_0' (0#1) [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.runs/synth_1/.Xil/Vivado-14449-VLSIdevbox/realtime/xadc_wiz_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'soundsensor' (0#1) [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.srcs/sources_1/new/soundsensor.v:23]
+WARNING: [Synth 8-3917] design soundsensor has port led[3] driven by constant 0
+WARNING: [Synth 8-3917] design soundsensor has port led[2] driven by constant 0
+WARNING: [Synth 8-3917] design soundsensor has port led[1] driven by constant 0
+WARNING: [Synth 8-3917] design soundsensor has port led[0] driven by constant 0
+WARNING: [Synth 8-7129] Port vp_in in module soundsensor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vn_in in module soundsensor is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2285.793 ; gain = 568.266 ; free physical = 1135 ; free virtual = 5793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2300.637 ; gain = 583.109 ; free physical = 1135 ; free virtual = 5793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2300.637 ; gain = 583.109 ; free physical = 1135 ; free virtual = 5793
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2300.637 ; gain = 0.000 ; free physical = 1135 ; free virtual = 5793
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0/xadc_wiz_0_in_context.xdc] for cell 'your_instance_name'
+Finished Parsing XDC File [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0/xadc_wiz_0_in_context.xdc] for cell 'your_instance_name'
+Parsing XDC File [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.srcs/constrs_1/new/constraints.xdc]
+Finished Parsing XDC File [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.srcs/constrs_1/new/constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.srcs/constrs_1/new/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/soundsensor_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/soundsensor_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2405.375 ; gain = 0.000 ; free physical = 1139 ; free virtual = 5797
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2405.410 ; gain = 0.000 ; free physical = 1139 ; free virtual = 5797
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2405.410 ; gain = 687.883 ; free physical = 1139 ; free virtual = 5803
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2413.379 ; gain = 695.852 ; free physical = 1139 ; free virtual = 5803
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2413.379 ; gain = 695.852 ; free physical = 1139 ; free virtual = 5803
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2413.379 ; gain = 695.852 ; free physical = 1140 ; free virtual = 5804
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	               12 Bit    Registers := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3917] design soundsensor has port led[3] driven by constant 0
+WARNING: [Synth 8-3917] design soundsensor has port led[2] driven by constant 0
+WARNING: [Synth 8-3917] design soundsensor has port led[1] driven by constant 0
+WARNING: [Synth 8-3917] design soundsensor has port led[0] driven by constant 0
+WARNING: [Synth 8-7129] Port vp_in in module soundsensor is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vn_in in module soundsensor is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 2413.379 ; gain = 695.852 ; free physical = 1140 ; free virtual = 5808
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2451.379 ; gain = 733.852 ; free physical = 1046 ; free virtual = 5714
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2451.379 ; gain = 733.852 ; free physical = 1046 ; free virtual = 5714
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2460.395 ; gain = 742.867 ; free physical = 1038 ; free virtual = 5706
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 2647.207 ; gain = 929.680 ; free physical = 864 ; free virtual = 5533
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 2647.207 ; gain = 929.680 ; free physical = 864 ; free virtual = 5533
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 2647.207 ; gain = 929.680 ; free physical = 864 ; free virtual = 5533
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 2647.207 ; gain = 929.680 ; free physical = 864 ; free virtual = 5533
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 2647.207 ; gain = 929.680 ; free physical = 864 ; free virtual = 5533
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 2647.207 ; gain = 929.680 ; free physical = 864 ; free virtual = 5533
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |xadc_wiz_0    |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |xadc_wiz |     1|
+|2     |BUFG     |     1|
+|3     |FDRE     |    12|
+|4     |IBUF     |     3|
+|5     |OBUF     |    16|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 2647.207 ; gain = 929.680 ; free physical = 864 ; free virtual = 5533
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 6 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:31 ; elapsed = 00:00:32 . Memory (MB): peak = 2647.207 ; gain = 824.906 ; free physical = 864 ; free virtual = 5533
+Synthesis Optimization Complete : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 2647.215 ; gain = 929.680 ; free physical = 864 ; free virtual = 5533
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2647.215 ; gain = 0.000 ; free physical = 864 ; free virtual = 5533
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2647.215 ; gain = 0.000 ; free physical = 1038 ; free virtual = 5706
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 6648d82c
+INFO: [Common 17-83] Releasing license: Synthesis
+24 Infos, 12 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:45 ; elapsed = 00:00:41 . Memory (MB): peak = 2647.242 ; gain = 1085.770 ; free physical = 1038 ; free virtual = 5706
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1915.906; main = 1780.009; forked = 281.848
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3530.387; main = 2647.211; forked = 993.988
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2671.219 ; gain = 0.000 ; free physical = 1038 ; free virtual = 5706
+INFO: [Common 17-1381] The checkpoint '/home/krushna_dev/all_verilog_codes/vivado/sound_sensor/sound_sensor.runs/synth_1/soundsensor.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file soundsensor_utilization_synth.rpt -pb soundsensor_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Jan 20 15:04:35 2026...

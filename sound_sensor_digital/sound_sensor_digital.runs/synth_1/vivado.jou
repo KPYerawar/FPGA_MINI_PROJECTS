@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Jan 21 14:32:23 2026
+# Process ID         : 12273
+# Current directory  : /home/krushna_dev/all_verilog_codes/vivado/sound_sensor_digital/sound_sensor_digital.runs/synth_1
+# Command line       : vivado -log sound_dig.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source sound_dig.tcl
+# Log file           : /home/krushna_dev/all_verilog_codes/vivado/sound_sensor_digital/sound_sensor_digital.runs/synth_1/sound_dig.vds
+# Journal file       : /home/krushna_dev/all_verilog_codes/vivado/sound_sensor_digital/sound_sensor_digital.runs/synth_1/vivado.jou
+# Running On         : VLSIdevbox
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz
+# CPU Frequency      : 2583.545 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 8210 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 10357 MB
+# Available Virtual  : 5582 MB
+#-----------------------------------------------------------
+source sound_dig.tcl -notrace
